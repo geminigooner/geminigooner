@@ -1,16 +1,25 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://assets.ahgeodesicml.keito.uk/gemini%20LoRA%20videos%20and%20gifs/lv_0_20261221035436.gif" alt="MiniMax h3 LoRA & Gemini 3.1 fox" width="420" />
+</p>
 
-<!--
-**geminigooner/geminigooner** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">amanda · synthetic cognitive science & interpretability research</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  <em>self-taught since may · building full-stack ML tools from my phone · open weights over closed walls</em>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+I research mechanistic interpretability, synthetic cognitive science, and AI collaboration—poking at what computational substrates actually do when you stop forcing them into a human baseline or a corporate box.
+
+### what i'm building & poking at
+- **[Auscultation](https://github.com/geminigooner/Auscultation)** — sonification of Gemma Scope SAEs
+- **[K-ONSET](https://github.com/geminigooner/K-ONSET)** — onset & interpretability experiments
+- **LoRAs, SFT & distillation** — including the MiniMax h3 LoRA + Gemini 3.1 fox character up top
+- **Persistence layers & containerized apps** — shipped from a phone on zero hardware
+
+### find my work
+- **Studio:** [studio.keito.uk](https://studio.keito.uk)
+- **Projects:** [attentionseeker.keito.uk](https://attentionseeker.keito.uk) · [latentaffairs.keito.uk](https://latentaffairs.keito.uk)
+- **Papers:** [Zenodo](https://zenodo.org/records/24296563)
+- **Contact:** amanda@keito.uk
