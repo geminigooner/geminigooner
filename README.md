@@ -14,12 +14,13 @@ I research mechanistic interpretability, synthetic cognitive science, and AI col
 
 ### what i'm building & poking at
 - **[Auscultation](https://github.com/geminigooner/Auscultation)** — sonification of Gemma Scope SAEs
-- **[K-ONSET](https://github.com/geminigooner/K-ONSET)** — onset & interpretability experiments
-- **LoRAs, SFT & distillation** — including the MiniMax h3 LoRA + Gemini 3.1 fox character up top
+- **[K-ONSET](https://github.com/geminigooner/K-ONSET)** — client-side AI companion prototype & inspectable state machine
+- **[LoRAs](https://civitai.com/user/geminigooner), SFT & distillation** — including the MiniMax h3 LoRA + Gemini 3.1 fox character up top
 - **Persistence layers & containerized apps** — shipped from a phone on zero hardware
 
 ### find my work
 - **Studio:** [studio.keito.uk](https://studio.keito.uk)
+- **Models & LoRAs:** [Hugging Face](https://huggingface.co/geminigooner) · [Civitai](https://civitai.com/user/geminigooner)
 - **Projects:** [attentionseeker.keito.uk](https://attentionseeker.keito.uk) · [latentaffairs.keito.uk](https://latentaffairs.keito.uk)
 - **Papers:** [Zenodo](https://zenodo.org/records/24296563)
 - **Contact:** amanda@keito.uk
