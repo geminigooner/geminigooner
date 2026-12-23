@@ -1,3 +1,5 @@
+<p align="center"><img src="https://assets.ahgeodesicml.keito.uk/gemini%20LoRA%20videos%20and%20gifs/lv_0_20261221041630.gif" alt="MiniMax h3 LoRA & Gemini 3.1 fox" width="420"></p>
+
 <p align="center"><img src="./banner.webp" alt="Amanda Hatley — self-taught ML researcher, phone-only, still shipping" width="100%"></p>
 
 **Self-taught ML researcher & builder · East Tennessee · phone-only, no PC, still shipping**
