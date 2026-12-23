@@ -52,6 +52,12 @@ Eleven open-access papers on Zenodo (CC-BY 4.0), including:
 
 ---
 
+## 🎨 LoRAs
+
+I make character LoRAs on [Civitai](https://civitai.com/user/geminigooner) and Hugging Face — including twink chibi video 1, TwinkChibi-V3, TwinkChibi_v2, Japanese Brazilian Influencer for Minimax3, Japanese-Brazil-influencer, and the AI character lineup where each model designs itself: Gemini fox-boy, ChatGPT bunny boy, Gemma neko, Grok fox, and HY4 fennec fox.
+
+---
+
 ## 🛠️ How I work
 
 - Models are orchestrated, not worshipped: architecture first, then build, then verify against the record
